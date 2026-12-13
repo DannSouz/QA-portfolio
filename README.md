@@ -2,9 +2,15 @@
 
 <div align="center">
 
-🌸 Portfólio de estudos e projetos práticos em **Quality Assurance e Testes de Software**
+🌸 Portfólio público de estudos e projetos práticos em **Quality Assurance e Testes de Software**
 
-✨ registrando minha evolução, aprendizados e práticas na área de QA, um projeto de cada vez ♡
+✨ documentando cenários, evidências, análise de requisitos e defeitos reais, um teste de cada vez ♡
+
+<br>
+
+[![Online Resume](https://img.shields.io/badge/Online_Resume-FF69B4?style=for-the-badge&logo=read-the-docs&logoColor=white)](https://dannsouz.github.io/My-Resume/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-DDA0DD?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/danna-souza/)
+[![GitHub Profile](https://img.shields.io/badge/GitHub_Profile-FF8FAB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DannSouz)
 
 </div>
 
@@ -12,73 +18,63 @@
 
 ## 💗 Sobre este portfólio
 
-Este repositório acompanha minha evolução na área de **Quality Assurance**, reunindo estudos, exercícios e projetos práticos desenvolvidos ao longo da minha transição para tecnologia.
+Este repositório reúne meus estudos estruturados, exercícios práticos e projetos de **Quality Assurance (QA)** desenvolvidos na minha transição de **Qualidade Industrial** para **Testes de Software**.
 
-Aqui vou registrar conteúdos como:
-
-- 🌷 fundamentos de testes
-- 🌷 cenários e casos de teste
-- 🌷 técnicas de projeto de teste
-- 🌷 testes de regressão, sanity e smoke
-- 🌷 documentação de testes
-- 🌷 registro e acompanhamento de defeitos
-- 🌷 evidências de execução
-- 🌷 análise de problemas
-- 🌷 indicadores de qualidade
-- 🌷 melhoria contínua
+O objetivo é manter artefatos reais e rastreáveis de QA — da interpretação de requisitos à criação de casos de teste, registro de evidências e identificação de divergências.
 
 ---
 
-## 🎀 Conteúdos do portfólio
+## 🧪 Projeto em Destaque
 
-- [x] 🌸 Fundamentos de Testes
-- [ ] 💗 Cenários e Casos de Teste
-- [ ] 🌷 Técnicas de Projeto de Teste
-- [ ] 🧪 Execução de Testes
-- [ ] 🐞 Bug Reports
-- [ ] 📸 Evidências
-- [ ] 📄 Relatórios de Teste
+### 🎀 [Bug Bank — Testes Manuais de Cadastro](./02-casos-de-testes/bug-bank/readme.md)
 
----
+Projeto prático de testes manuais no formulário de cadastro da aplicação **Bug Bank**, cobrindo cenários positivos, negativos e exploratórios com comparação entre resultado esperado e resultado obtido.
 
-## 🌸 Projetos práticos
+| Caso de Teste | Cenário | Status |
+|---|---|---|
+| **CT01** | Cadastro com dados válidos (criação de conta e saldo inicial) | ✅ PASS |
+| **CT02** | E-mail obrigatório em branco *(divergência na mensagem de validação)* | ❌ FAIL |
+| **CT03** | Cadastro com e-mail em formato inválido | ✅ PASS |
 
-### 🎀 Bug Bank
-
-Projeto prático de testes manuais realizado na aplicação **Bug Bank**, com criação, execução e documentação de casos de teste.
-
-Neste projeto foram trabalhados:
-
-- cenário positivo
-- cenário negativo
-- cenário exploratório
-- resultado esperado x resultado obtido
-- evidências de execução
-- status PASS e FAIL
-
-📁 `02-casos-de-teste/bug-bank/`
+- 📄 **[Ver documentação completa do projeto](./02-casos-de-testes/bug-bank/readme.md)**
+- 📸 **[Abrir PDF com casos de teste e evidências de execução](./02-casos-de-testes/bug-bank/casos-de-teste-cadastro-bug-bank.pdf)**
 
 ---
 
-## 🧪 O que estou praticando
+## 📚 Exercícios & Fundamentos
 
-Ao longo dos projetos deste portfólio, estou desenvolvendo prática em:
+### 🌸 [01 — Fundamentos de Testes](./01-fundamentos-de-testes/README.md)
 
-- criação e execução de casos de teste
-- interpretação de requisitos
-- documentação de resultados
-- análise de divergências
-- registro de evidências
-- identificação de defeitos
-- organização de artefatos de teste
+Estudos teóricos e exercícios práticos aplicados a cenários de negócio:
+
+- **[Semana 01 — Fundamentos de Testes](./01-fundamentos-de-testes/semana-01-fundamentos.md):** erro, defeito e falha; teste vs. debugging; verificação e validação; princípios de teste.
+- **[Análise de Requisitos — Funcionalidade de Login](./01-fundamentos-de-testes/exercicio-funcionalidade-login.md):** levantamento de cenários e identificação de lacunas e ambiguidades nos requisitos antes da execução.
+- **[Análise de Defeito — Regra de Frete](./01-fundamentos-de-testes/exercicios-regra-de-frete.md):** identificação de falha em condição de limite (`valor > 200` vs. `valor >= 200`) e diferenciação entre verificação e validação.
 
 ---
 
-## 🌷 Em desenvolvimento
+## 🗂️ Estrutura & Roadmap do Portfólio
 
-Este portfólio continuará crescendo conforme avanço nos estudos e projetos de QA.
+| Módulo | Conteúdo | Status |
+|---|---|---|
+| [01-fundamentos-de-testes](./01-fundamentos-de-testes/) | Conceitos base, análise de requisitos e regra de negócio | ✅ Concluído |
+| [02-casos-de-testes](./02-casos-de-testes/bug-bank/) | Cenários, casos de teste, execução e evidências (*Bug Bank*) | 🔄 Em andamento |
+| `03-tecnicas-de-teste` | Partição de equivalência, valor limite e tabela de decisão | ⏳ Em breve |
+| `04-execucao-de-testes` | Ciclos de execução, regressão, sanity e smoke tests | ⏳ Em breve |
+| `05-bug-reports` | Relatos estruturados de defeitos alinhados ao ISTQB | ⏳ Em breve |
+| `06-evidencias` | Organização de evidências de execução | ⏳ Em breve |
+| `07-relatorios` | Relatórios de teste e indicadores de qualidade | ⏳ Em breve |
 
-Novos conteúdos, exercícios e projetos serão adicionados ao longo da minha evolução na área. 💗
+---
+
+## 🌷 Habilidades praticadas
+
+- Interpretação de requisitos e regras de negócio
+- Criação e execução de cenários positivos, negativos e exploratórios
+- Análise de resultado esperado x resultado obtido e identificação de defeitos
+- Registro de evidências e organização de artefatos de teste
+
+---
 
 <div align="center">
 
