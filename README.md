@@ -8,6 +8,7 @@
 
 <br>
 
+[![QA Automated Tests](https://github.com/DannSouz/QA-portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/DannSouz/QA-portfolio/actions/workflows/ci.yml)
 [![Online Resume](https://img.shields.io/badge/Online_Resume-FF69B4?style=for-the-badge&logo=read-the-docs&logoColor=white)](https://dannsouz.github.io/My-Resume/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-DDA0DD?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/danna-souza/)
 [![GitHub Profile](https://img.shields.io/badge/GitHub_Profile-FF8FAB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DannSouz)
@@ -37,7 +38,9 @@ Projeto prático de testes manuais no formulário de cadastro da aplicação **B
 | **CT03** | Cadastro com e-mail em formato inválido | ✅ PASS |
 
 - 📄 **[Ver documentação completa do projeto](./02-casos-de-testes/bug-bank/readme.md)**
-- 📸 **[Abrir PDF com casos de teste e evidências de execução](./02-casos-de-testes/bug-bank/casos-de-teste-cadastro-bug-bank.pdf)**
+- 🧪 **[Ver casos de teste em Markdown / Gherkin](./02-casos-de-testes/bug-bank/casos-de-teste.md)**
+- 🐞 **[Ver bug report formal do CT02 (BUG-001)](./05-bug-reports/BUG-001-email-obrigatorio.md)**
+- 📸 **[Abrir PDF com evidências visuais](./02-casos-de-testes/bug-bank/casos-de-teste-cadastro-bug-bank.pdf)**
 
 ---
 
@@ -53,17 +56,24 @@ Estudos teóricos e exercícios práticos aplicados a cenários de negócio:
 
 ---
 
-## 🗂️ Estrutura & Roadmap do Portfólio
+## 🗂️ Estrutura do Portfólio
 
 | Módulo | Conteúdo | Status |
 |---|---|---|
 | [01-fundamentos-de-testes](./01-fundamentos-de-testes/) | Conceitos base, análise de requisitos e regra de negócio | ✅ Concluído |
-| [02-casos-de-testes](./02-casos-de-testes/bug-bank/) | Cenários, casos de teste, execução e evidências (*Bug Bank*) | 🔄 Em andamento |
-| `03-tecnicas-de-teste` | Partição de equivalência, valor limite e tabela de decisão | ⏳ Em breve |
-| `04-execucao-de-testes` | Ciclos de execução, regressão, sanity e smoke tests | ⏳ Em breve |
-| `05-bug-reports` | Relatos estruturados de defeitos alinhados ao ISTQB | ⏳ Em breve |
-| `06-evidencias` | Organização de evidências de execução | ⏳ Em breve |
-| `07-relatorios` | Relatórios de teste e indicadores de qualidade | ⏳ Em breve |
+| [02-casos-de-testes](./02-casos-de-testes/bug-bank/) | Cenários em Gherkin/Markdown, execução e evidências (*Bug Bank*) | ✅ Ativo |
+| [05-bug-reports](./05-bug-reports/) | Relatos estruturados de defeitos no padrão ISTQB (`BUG-001`) | ✅ Ativo |
+| [tests/api](./tests/api/test_serverest_api.py) | Automação de testes de API REST (`pytest` + `requests` na ServeRest) | 🔄 Em andamento |
+| [.github/workflows/ci.yml](./.github/workflows/ci.yml) | Pipeline de integração contínua (GitHub Actions) | ✅ Configurado |
+
+### ▶️ Como rodar os testes automatizados localmente
+
+```bash
+python -m venv .venv
+.\.venv\Scripts\activate
+pip install -r requirements.txt
+pytest -v
+```
 
 ---
 

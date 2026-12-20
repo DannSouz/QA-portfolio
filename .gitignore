@@ -1,0 +1,19 @@
+# Ambientes virtuais Python
+.venv/
+venv/
+
+# Cache Python e Pytest
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Relatórios / evidências temporárias locais
+.coverage
+htmlcov/
+test-results/
+playwright-report/
+
+# Sistema operacional / IDE
+.DS_Store
+Thumbs.db
+.vscode/
