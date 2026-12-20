@@ -63,7 +63,8 @@ Estudos teóricos e exercícios práticos aplicados a cenários de negócio:
 | [01-fundamentos-de-testes](./01-fundamentos-de-testes/) | Conceitos base, análise de requisitos e regra de negócio | ✅ Concluído |
 | [02-casos-de-testes](./02-casos-de-testes/bug-bank/) | Cenários em Gherkin/Markdown, execução e evidências (*Bug Bank*) | ✅ Ativo |
 | [05-bug-reports](./05-bug-reports/) | Relatos estruturados de defeitos no padrão ISTQB (`BUG-001`) | ✅ Ativo |
-| [tests/api](./tests/api/test_serverest_api.py) | Automação de testes de API REST (`pytest` + `requests` na ServeRest) | 🔄 Em andamento |
+| [tests/api](./tests/api/test_serverest_api.py) | Automação de testes de API REST (`pytest` + `requests` na ServeRest) | ✅ Concluído |
+| [tests/e2e](./tests/e2e/test_bugbank_cadastro.py) | Automação Web E2E com Playwright (Python) no *Bug Bank* (inclui `xfail` do `BUG-001`) | ✅ Concluído |
 | [.github/workflows/ci.yml](./.github/workflows/ci.yml) | Pipeline de integração contínua (GitHub Actions) | ✅ Configurado |
 
 ### ▶️ Como rodar os testes automatizados localmente
@@ -72,6 +73,7 @@ Estudos teóricos e exercícios práticos aplicados a cenários de negócio:
 python -m venv .venv
 .\.venv\Scripts\activate
 pip install -r requirements.txt
+playwright install chromium
 pytest -v
 ```
 
