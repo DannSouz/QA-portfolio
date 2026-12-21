@@ -36,6 +36,11 @@ O sistema deve impedir o cadastro e exibir abaixo do campo E-mail a mensagem esp
 O sistema impede o cadastro, mas exibe a mensagem genérica:
 > `"É campo obrigatório"`
 
-## Evidência
+## Evidência e Rastreabilidade
 
 - Captura de tela registrada em [casos-de-teste-cadastro-bug-bank.pdf](../test-cases/bug-bank/casos-de-teste-cadastro-bug-bank.pdf) (seção CT02).
+- Cobertura automatizada marcada como `xfail` em [`tests/e2e/test_bugbank_cadastro.py`](../../tests/e2e/test_bugbank_cadastro.py).
+
+---
+
+[← Voltar para Bug Reports](./README.md) • [← Voltar para Manual Testing](../README.md)

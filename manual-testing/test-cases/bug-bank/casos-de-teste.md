@@ -71,3 +71,7 @@ Então o sistema deve identificar o formato inválido
 
 - **Resultado Obtido:** O sistema acusou formato inválido, bloqueou o envio e nenhuma conta foi criada.
 - **Status:** ✅ PASS
+
+---
+
+[← Voltar para Bug Bank](./README.md) • [← Voltar para Manual Testing](../../README.md)
