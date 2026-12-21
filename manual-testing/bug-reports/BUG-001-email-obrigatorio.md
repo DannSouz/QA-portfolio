@@ -6,7 +6,7 @@
 | :--- | :--- |
 | **ID** | `BUG-001` |
 | **Projeto / Módulo** | Bug Bank — Formulário de Cadastro |
-| **Caso de Teste Relacionado** | [CT02 — E-mail obrigatório em branco](../02-casos-de-testes/bug-bank/casos-de-teste.md#ct02--e-mail-obrigatório-em-branco) |
+| **Caso de Teste Relacionado** | [CT02 — E-mail obrigatório em branco](../test-cases/bug-bank/casos-de-teste.md#ct02--e-mail-obrigatório-em-branco) |
 | **Severidade** | Baixa *(funcionalidade de bloqueio opera corretamente; divergência de copy/requisito)* |
 | **Prioridade** | Baixa |
 | **Status** | Aberto |
@@ -38,4 +38,4 @@ O sistema impede o cadastro, mas exibe a mensagem genérica:
 
 ## Evidência
 
-- Captura de tela registrada em [casos-de-teste-cadastro-bug-bank.pdf](../02-casos-de-testes/bug-bank/casos-de-teste-cadastro-bug-bank.pdf) (seção CT02).
+- Captura de tela registrada em [casos-de-teste-cadastro-bug-bank.pdf](../test-cases/bug-bank/casos-de-teste-cadastro-bug-bank.pdf) (seção CT02).

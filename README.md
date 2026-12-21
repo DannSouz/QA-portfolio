@@ -2,9 +2,9 @@
 
 <div align="center">
 
-🌸 Portfólio público de estudos e projetos práticos em **Quality Assurance e Testes de Software**
+🌸 Portfólio público de projetos práticos em **Quality Assurance, Testes Manuais e Automação de Testes**
 
-✨ documentando cenários, evidências, análise de requisitos e defeitos reais, um teste de cada vez ♡
+✨ documentando cenários em Gherkin, evidências, bug reports ISTQB, testes automatizados (API + E2E) e CI ♡
 
 <br>
 
@@ -19,55 +19,68 @@
 
 ## 💗 Sobre este portfólio
 
-Este repositório reúne meus estudos estruturados, exercícios práticos e projetos de **Quality Assurance (QA)** desenvolvidos na minha transição de **Qualidade Industrial** para **Testes de Software**.
+Este repositório reúne meus artefatos práticos de **Quality Assurance (QA)** desenvolvidos na minha transição de **Qualidade Industrial** para **Testes de Software**, dividido em dois pilares claros:
 
-O objetivo é manter artefatos reais e rastreáveis de QA — da interpretação de requisitos à criação de casos de teste, registro de evidências e identificação de divergências.
-
----
-
-## 🧪 Projeto em Destaque
-
-### 🎀 [Bug Bank — Testes Manuais de Cadastro](./02-casos-de-testes/bug-bank/readme.md)
-
-Projeto prático de testes manuais no formulário de cadastro da aplicação **Bug Bank**, cobrindo cenários positivos, negativos e exploratórios com comparação entre resultado esperado e resultado obtido.
-
-| Caso de Teste | Cenário | Status |
-|---|---|---|
-| **CT01** | Cadastro com dados válidos (criação de conta e saldo inicial) | ✅ PASS |
-| **CT02** | E-mail obrigatório em branco *(divergência na mensagem de validação)* | ❌ FAIL |
-| **CT03** | Cadastro com e-mail em formato inválido | ✅ PASS |
-
-- 📄 **[Ver documentação completa do projeto](./02-casos-de-testes/bug-bank/readme.md)**
-- 🧪 **[Ver casos de teste em Markdown / Gherkin](./02-casos-de-testes/bug-bank/casos-de-teste.md)**
-- 🐞 **[Ver bug report formal do CT02 (BUG-001)](./05-bug-reports/BUG-001-email-obrigatorio.md)**
-- 📸 **[Abrir PDF com evidências visuais](./02-casos-de-testes/bug-bank/casos-de-teste-cadastro-bug-bank.pdf)**
+- **🧪 `manual-testing/`** — fundamentos de teste, análise de requisitos, casos de teste em Gherkin/Markdown, evidências visuais e bug reports no padrão ISTQB.
+- **🤖 `tests/`** — automação de testes de **API REST** (`pytest` + `requests`) e **Web E2E** (`Playwright`), executados automaticamente via **GitHub Actions CI**.
 
 ---
 
-## 📚 Exercícios & Fundamentos
+## 🗂️ Arquitetura do Repositório
 
-### 🌸 [01 — Fundamentos de Testes](./01-fundamentos-de-testes/README.md)
-
-Estudos teóricos e exercícios práticos aplicados a cenários de negócio:
-
-- **[Semana 01 — Fundamentos de Testes](./01-fundamentos-de-testes/semana-01-fundamentos.md):** erro, defeito e falha; teste vs. debugging; verificação e validação; princípios de teste.
-- **[Análise de Requisitos — Funcionalidade de Login](./01-fundamentos-de-testes/exercicio-funcionalidade-login.md):** levantamento de cenários e identificação de lacunas e ambiguidades nos requisitos antes da execução.
-- **[Análise de Defeito — Regra de Frete](./01-fundamentos-de-testes/exercicios-regra-de-frete.md):** identificação de falha em condição de limite (`valor > 200` vs. `valor >= 200`) e diferenciação entre verificação e validação.
+```text
+QA-portfolio/
+├── .github/workflows/
+│   └── ci.yml                             # Pipeline CI (API + E2E)
+├── manual-testing/                        # Testes manuais, fundamentos e defeitos
+│   ├── fundamentals/                      # Conceitos base e análise de requisitos
+│   ├── test-cases/bug-bank/               # Casos de teste (Gherkin) + PDF de evidências
+│   └── bug-reports/                       # Relatos de defeitos no padrão ISTQB (BUG-001)
+├── tests/                                 # Automação de testes (Python + Pytest)
+│   ├── api/test_serverest_api.py          # Testes automatizados de API REST (ServeRest)
+│   └── e2e/test_bugbank_cadastro.py       # Testes Web E2E com Playwright (Bug Bank)
+└── requirements.txt
+```
 
 ---
 
-## 🗂️ Estrutura do Portfólio
+## 🧪 Projetos em Destaque
 
-| Módulo | Conteúdo | Status |
-|---|---|---|
-| [01-fundamentos-de-testes](./01-fundamentos-de-testes/) | Conceitos base, análise de requisitos e regra de negócio | ✅ Concluído |
-| [02-casos-de-testes](./02-casos-de-testes/bug-bank/) | Cenários em Gherkin/Markdown, execução e evidências (*Bug Bank*) | ✅ Ativo |
-| [05-bug-reports](./05-bug-reports/) | Relatos estruturados de defeitos no padrão ISTQB (`BUG-001`) | ✅ Ativo |
-| [tests/api](./tests/api/test_serverest_api.py) | Automação de testes de API REST (`pytest` + `requests` na ServeRest) | ✅ Concluído |
-| [tests/e2e](./tests/e2e/test_bugbank_cadastro.py) | Automação Web E2E com Playwright (Python) no *Bug Bank* (inclui `xfail` do `BUG-001`) | ✅ Concluído |
-| [.github/workflows/ci.yml](./.github/workflows/ci.yml) | Pipeline de integração contínua (GitHub Actions) | ✅ Configurado |
+### 🎀 [Bug Bank — Testes Manuais + Automação E2E](./manual-testing/test-cases/bug-bank/README.md)
 
-### ▶️ Como rodar os testes automatizados localmente
+Cobertura ponta a ponta do formulário de cadastro da aplicação **Bug Bank**, conectando especificação manual em Gherkin, rastreabilidade de defeito e automação Web E2E com Playwright.
+
+| Caso de Teste | Cenário | Manual | Automação E2E |
+| :--- | :--- | :---: | :---: |
+| **CT01** | Cadastro com dados válidos (criação de conta e saldo inicial) | ✅ PASS | ✅ Automatizado |
+| **CT02** | E-mail obrigatório em branco *(divergência na mensagem de validação)* | ❌ FAIL | ⚠️ `xfail` ([BUG-001](./manual-testing/bug-reports/BUG-001-email-obrigatorio.md)) |
+| **CT03** | Cadastro com e-mail em formato inválido | ✅ PASS | ✅ Automatizado |
+
+- 📄 **[Documentação completa do projeto](./manual-testing/test-cases/bug-bank/README.md)**
+- 🧪 **[Casos de teste em Markdown / Gherkin](./manual-testing/test-cases/bug-bank/casos-de-teste.md)**
+- 🐞 **[Bug Report formal do CT02 — BUG-001 (ISTQB)](./manual-testing/bug-reports/BUG-001-email-obrigatorio.md)**
+- 📸 **[PDF com evidências visuais](./manual-testing/test-cases/bug-bank/casos-de-teste-cadastro-bug-bank.pdf)**
+- 🤖 **[Suíte E2E em Playwright](./tests/e2e/test_bugbank_cadastro.py)**
+
+---
+
+### 🌐 [ServeRest — Automação de Testes de API REST](./tests/api/test_serverest_api.py)
+
+Testes automatizados de API REST desenvolvidos em **Python** com `pytest` e `requests`, validando fluxos e contratos da API pública **ServeRest** dentro da pipeline de CI.
+
+---
+
+### 📚 [Fundamentos & Análise de Requisitos](./manual-testing/fundamentals/README.md)
+
+Estudos aplicados a cenários reais de negócio:
+
+- **[Semana 01 — Fundamentos de Testes](./manual-testing/fundamentals/semana-01-fundamentos.md):** erro, defeito e falha; teste vs. debugging; verificação e validação; princípios de teste.
+- **[Análise de Requisitos — Funcionalidade de Login](./manual-testing/fundamentals/exercicio-funcionalidade-login.md):** levantamento de cenários e identificação de lacunas e ambiguidades antes da execução.
+- **[Análise de Defeito — Regra de Frete](./manual-testing/fundamentals/exercicios-regra-de-frete.md):** análise de valor limite (`valor > 200` vs. `valor >= 200`) e verificação vs. validação.
+
+---
+
+## ▶️ Como rodar os testes automatizados localmente
 
 ```bash
 python -m venv .venv
@@ -81,10 +94,11 @@ pytest -v
 
 ## 🌷 Habilidades praticadas
 
-- Interpretação de requisitos e regras de negócio
-- Criação e execução de cenários positivos, negativos e exploratórios
-- Análise de resultado esperado x resultado obtido e identificação de defeitos
-- Registro de evidências e organização de artefatos de teste
+- Interpretação de requisitos, regras de negócio e análise de valor limite
+- Escrita de cenários em Gherkin (positivos, negativos e exploratórios)
+- Reporte de defeitos no padrão **ISTQB** com evidências e rastreabilidade
+- Automação de testes de **API REST** (`pytest` + `requests`) e **Web E2E** (`Playwright`)
+- Execução contínua de testes com **GitHub Actions CI**
 
 ---
 
@@ -92,7 +106,7 @@ pytest -v
 
 ˚₊‧꒰ა 🎀 ໒꒱ ‧₊˚
 
-**testando • documentando • aprendendo • evoluindo**
+**testando • documentando • automatizando • evoluindo**
 
 🌸 um teste de cada vez ♡
 

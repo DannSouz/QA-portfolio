@@ -12,7 +12,7 @@
 | ID | Cenário | Tipo | Status | Defeito Associado |
 | :--- | :--- | :--- | :---: | :--- |
 | **CT01** | Cadastro com dados válidos e saldo inicial | Positivo | ✅ PASS | — |
-| **CT02** | Cadastro com campo E-mail obrigatório em branco | Negativo | ❌ FAIL | [BUG-001](../../05-bug-reports/BUG-001-email-obrigatorio.md) |
+| **CT02** | Cadastro com campo E-mail obrigatório em branco | Negativo | ❌ FAIL | [BUG-001](../../bug-reports/BUG-001-email-obrigatorio.md) |
 | **CT03** | Cadastro com e-mail em formato inválido | Negativo | ✅ PASS | — |
 
 ---
@@ -51,7 +51,7 @@ Então o sistema deve bloquear o cadastro
 ```
 
 - **Resultado Obtido:** O sistema bloqueou o cadastro, mas exibiu a mensagem `"É campo obrigatório"` em vez de `"Email não pode ser vazio"`.
-- **Status:** ❌ FAIL → Registrado em [BUG-001](../../05-bug-reports/BUG-001-email-obrigatorio.md).
+- **Status:** ❌ FAIL → Registrado em [BUG-001](../../bug-reports/BUG-001-email-obrigatorio.md).
 
 ---
 

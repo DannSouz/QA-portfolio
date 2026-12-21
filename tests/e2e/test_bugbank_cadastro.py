@@ -1,6 +1,6 @@
 """
 Testes automatizados Web (E2E) — Bug Bank (https://bugbank.netlify.app/)
-Espelha os casos manuais de 02-casos-de-testes/bug-bank/casos-de-teste.md.
+Espelha os casos manuais de manual-testing/test-cases/bug-bank/casos-de-teste.md.
 """
 
 import re
