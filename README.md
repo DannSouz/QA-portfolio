@@ -106,8 +106,6 @@ pytest -v
 
 ˚₊‧꒰ა 🎀 ໒꒱ ‧₊˚
 
-**testando • documentando • automatizando • evoluindo**
-
-🌸 um teste de cada vez ♡
+🌸 ♡
 
 </div>
