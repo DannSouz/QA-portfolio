@@ -107,8 +107,6 @@ pytest -v
 
 ˚₊‧꒰ა 🎀 ໒꒱ ‧₊˚
 
-💗 qualidade, rastreabilidade e melhoria contínua 💗
-
 🌷 por [Danna Souza](https://github.com/DannSouz) 🌷
 
 ⋆｡‧˚ʚ♡ɞ˚‧｡⋆
